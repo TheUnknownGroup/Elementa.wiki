@@ -6,4 +6,4 @@ Although the program prompts you to download a certain JRE after closing, you ca
 
 **NOTE**: This will be updated if I so decide to switch to a different JRE version for the program, but that may be for later versions.
 
-That's all, thank you for downloading. For any other questions, please look back to [home](https://github.com/TheUnknownGroup/Elementa/wiki)
+That's all, thank you for downloading. For any other questions, please look back to [home](https://github.com/TheUnknownGroup/Elementa/wiki).
